@@ -1,0 +1,22 @@
+{
+  "listen_addr": ":8080",
+  "base_url": "https://feeds.example.com",
+  "default_interval_seconds": 600,
+  "default_user_agent": "Mozilla/5.0 (X11; Linux x86_64) miniagg/1.0",
+  "timeout_seconds": 15,
+  "max_body_bytes": 2097152,
+  "max_items_per_feed": 50,
+  "feeds": [
+    {
+      "name": "rozetked",
+      "url": "https://rozetked.me/rss.xml",
+      "interval_seconds": 600,
+      "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 Chrome/122 Safari/537.36"
+    },
+    {
+      "name": "github",
+      "url": "https://github.com/golang/go/releases.atom",
+      "interval_seconds": 900
+    }
+  ]
+}

@@ -1,0 +1,8 @@
+.git
+.github
+README.md
+compose.yaml
+config*.json
+*.log
+tmp
+dist

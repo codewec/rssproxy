@@ -1,0 +1,11 @@
+services:
+  rssproxy:
+    build:
+      context: .
+    image: ghcr.io/codewec/rssproxy:latest
+    container_name: rssproxy
+    ports:
+      - "8080:8080"
+    volumes:
+      - ./config.json:/app/config.json:ro
+    restart: unless-stopped
